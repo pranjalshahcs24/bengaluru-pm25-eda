@@ -1,0 +1,29 @@
+Urban Air Quality in Bengaluru: Exploratory Analysis of PM2.5 and Weather, 2021
+AAT project for Data Exploration and Visualization (23CS5PCDEV),
+B.M.S. College of Engineering, Bengaluru (Sep 2026 - Jan 2027).
+Guide: Amith Pradhaan, Assistant Professor, BMSCE
+Team
+Rahul M (1BM25CS498)
+Pranjal Shah (1WA24CS213)
+Param Veer Singh (1WA24CS201)
+About
+Exploratory data analysis of hourly PM2.5 at two Bengaluru monitoring
+stations (BTM Layout - CPCB, Hebbal - KSPCB) with city-level weather,
+2021. Covers cleaning, merging, univariate, bivariate and multivariate
+analysis, and visualisation.
+Data
+`Bengaluru_PM25_Weather_2021_Sample.csv` - 4,032 rows x 11 columns
+PM2.5: OpenAQ (https://openaq.org); weather: Open-Meteo (https://open-meteo.com)
+Accessed 8 December 2026
+Files
+`Bengaluru_PM25_EDA.ipynb` - full analysis notebook
+`Report/` - final project report (PDF and DOCX)
+`requirements.txt` - Python libraries used
+How to run
+`pip install -r requirements.txt`
+Open the notebook in Jupyter or Google Colab.
+Keep the CSV in the same folder, then Run All.
+Key findings
+Only about 19% of hourly PM2.5 values are recorded (771 of 4,032).
+Post-monsoon is the most polluted season, and the monsoon is the cleanest.
+Wind speed and PM2.5 are weakly negatively correlated (r = -0.274).
